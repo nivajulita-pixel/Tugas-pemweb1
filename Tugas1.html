@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Resep Kuliner - Dapur Nusantara</title>
+    
+    <style>
+        /* Pengaturan Dasar Halaman */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 20px;
+            background-color: #fdfbf7; /* Putih Gading Hangat */
+            color: #4a3b32; /* Cokelat Tua untuk Teks agar Nyaman Dibaca */
+            line-height: 1.6;
+        }
+
+        /* 1. HEADER (Cokelat Terakota/Bata Menengah) */
+        header {
+            background-color: #d97736; 
+            color: #ffffff;
+            padding: 30px 20px;
+            text-align: center;
+            border-radius: 8px;
+            margin-bottom: 12px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        
+        header h1 {
+            margin: 0;
+            font-size: 2.2rem;
+        }
+        
+        header p {
+            margin: 5px 0 15px 0;
+            opacity: 0.9;
+        }
+
+        /* Gaya untuk Gambar Banner di Header agar Rapi */
+        header img {
+            width: 100%;
+            max-width: 800px;
+            max-height: 300px;
+            object-fit: cover;
+            border-radius: 6px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* 2. NAV (Krem Hangat) */
+        nav {
+            background-color: #f3e9dc; 
+            padding: 12px;
+            text-align: center;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border: 1px solid #e6ccb2;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #5c3d2e;
+            font-weight: bold;
+            padding: 0 15px;
+            transition: color 0.2s;
+        }
+
+        nav a:hover {
+            color: #d97736;
+        }
+
+        /* 3. MAIN (Layout Flexbox untuk membagi area Kiri & Kanan) */
+        main {
+            display: flex;
+            gap: 20px;
+        }
+
+        /* DIV CLASS="CONTENT" (Mengambil porsi area kiri lebih luas) */
+        .content {
+            flex: 3;
+        }
+
+        /* ARTICLE (Krem Sangat Muda / Off-White) */
+        article {
+            background-color: #ffffff; 
+            padding: 25px;
+            border: 1px solid #ede0d4;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+        }
+
+        article h2 {
+            color: #7f4f24;
+            margin-top: 0;
+            border-bottom: 2px solid #ddb892;
+            padding-bottom: 8px;
+        }
+
+        /* SECTION (Aksen Warna Krem Lembut di dalam Article) */
+        section {
+            background-color: #fbf8f3; 
+            padding: 15px 20px;
+            margin-top: 15px;
+            border-left: 4px solid #b7b7a4; /* Aksen hijau sage/earthy lembut */
+            border-radius: 4px;
+        }
+        
+        section h3 {
+            margin-top: 0;
+            color: #6b705c;
+        }
+
+        /* ASIDE (Cokelat Muda Estetik di Samping Kanan) */
+        aside {
+            flex: 1;
+            background-color: #f5ebe0; 
+            padding: 25px;
+            border: 1px solid #e3d5ca;
+            border-radius: 8px;
+            height: fit-content;
+        }
+
+        aside h3 {
+            color: #7f4f24;
+            margin-top: 0;
+        }
+
+        /* 4. FOOTER (Tetap ada sesuai diagram tugas, tanpa teks penanda tugas) */
+        footer {
+            background-color: #4a3b32; 
+            color: #f5ebe0;
+            padding: 20px;
+            text-align: center;
+            border-radius: 8px;
+            margin-top: 20px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Dapur Rasa Nusantara</h1>
+        <p>Kumpulan resep masakan rumahan yang lezat dan mudah dibuat</p>
+        <img src="https://images.unsplash.com/photo-1541518763669-27fef04b14ea?q=80&w=1000&auto=format&fit=crop" alt="Banner Kuliner Nusantara">
+    </header>
+
+    <nav>
+        <a href="#">Beranda</a> | 
+        <a href="#">Galeri Kuliner</a> | 
+        <a href="#">Info Penulis</a>
+    </nav>
+
+    <main>
+        
+        <div class="content">
+            
+            <article id="beranda" class="card">
+                <h2>Selamat Datang di Blog Kami</h2>
+                <p>Temukan berbagai macam resep kuliner tradisional dan modern dengan panduan memasak yang sangat mudah dipahami oleh pemula sekalipun.</p>
+            </article>
+
+            <article id="galeri" class="card">
+                <h2>Galeri Resep Utama</h2>
+                <p>Berikut adalah beberapa foto dari menu masakan andalan kami minggu ini:</p>
+                
+                <section>
+                    <h3>1. Ayam Goreng Lengkuas</h3>
+                    <p>Olahan ayam goreng tradisional dengan taburan remahan bumbu lengkuas parut yang garing dan gurih bumbunya meresap.</p>
+                </section>
+
+                <section>
+                    <h3>2. Rendang Daging Sapi</h3>
+                    <p>Masakan khas Minang yang kaya akan rempah-rempah asli Indonesia, dimasak perlahan hingga tekstur daging empuk sempurna.</p>
+                </section>
+
+                <section>
+                    <h3>3. Es Cendol Nangka</h3>
+                    <p>Minuman pencuci mulut tradisional yang menyegarkan dengan paduan manis gula merah murni dan aroma nangka yang harum.</p>
+                </section>
+            </article>
+
+            <article id="kapster" class="card">
+                <h2>Profil Pemilik Blog</h2>
+                <p>Halo! Saya seorang pecinta kuliner Nusantara yang hobi membagikan resep masakan praktis lewat tulisan dan susunan kode semantik HTML ini.</p>
+            </article>
+
+        </div>
+
+        <aside>
+            <h3>Tips Dapur</h3>
+            <p>Pastikan menggunakan rempah yang segar agar rasa asli masakan keluar maksimal tanpa ketergantungan penyedap rasa buatan.</p>
+            <hr style="border: 0; border-top: 1px solid #d3c2b1; margin: 15px 0;">
+            <h3>Kategori Menu</h3>
+            <ul>
+                <li>Makanan Utama</li>
+                <li>Kue Tradisional</li>
+                <li>Minuman Segar</li>
+            </ul>
+        </aside>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Dapur Rasa Nusantara. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
